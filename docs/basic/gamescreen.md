@@ -13,7 +13,7 @@ The song select screen is where players pick the chart they want to play. The so
 <figcaption>Genre sort - Version sort - Name sort (Japanese alphabet)</figcaption>
 </figure>
 
-**LUMINOUS+**: additional sorting options were introduced. Charts within the three broad categories can now be **sub-sorted** by Genre (if you are in Version/Name sorting), Music Title, Date of Addition, Level, Score, All Justice/Full Combo achievement, Skill Clear Mark, or Full Chain.
+**LUMINOUS+**: sub-sorting options were introduced. Charts within the three broad categories can now be **sub-sorted** by Genre (if you are in Version/Name sorting), Music Title, Date of Addition, Level, Score, All Justice/Full Combo achievement, Skill Clear Mark, or Full Chain.
 
 ![Chunithm LUMINOUS sorting options](images/luminous-sorting.png)
 
@@ -21,7 +21,11 @@ The song select screen is where players pick the chart they want to play. The so
 
 ![Chunithm VERSE sorting options](images/verse-sorting.png)
 
-Other permanent folders exist for "Team Exclusives", Favourites (which are selected on Chunithm.NET in supported regions or in the [final check](#final-check) menu in **LUMINOUS+**), New Songs, Matching History, Online Battle (全国対戦), and Online Battle History.
+Other permanent folders exist for various features and gamemodes, including: “Team Exclusives”, Favourites (which are selected on Chunithm.NET in supported regions or in the [final check](#final-check) menu in **LUMINOUS+**), New Songs, Matching History, Online Battle (全国対戦), and Online Battle History, Class Certification, World’s End, Unlock Challenge, and Linked VERSE. See [Other Gamemodes](#other-gamemodes) for more details.
+
+**Mate+**: Category sub-folders have been added, and are toggled through the sort menu. This will group songs into folders such as genre, version, or rank.
+
+![Folder Sub-sort](images/mate+-sorting.png)
 
 Online Battle (全国対戦) was introduced in **NEW**, and is a matchmaking mode where players are (theoretically) placed in lobbies against other players of similar skill level and compete against each other across 4 songs as each player gets to pick one.
 

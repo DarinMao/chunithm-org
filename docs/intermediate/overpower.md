@@ -54,12 +54,15 @@ Details about overpower breakdown (including the calculation formula) can be fou
 
 Rating possession is an indicator that was introduced in Chunithm AMAZON PLUS. Achieving a rating possession will change the portion of the player card that includes the player tag, level, rating, and class badge/banner to have a silver, gold, platinum, or rainbow background depending on specific requirements. These requirements include achieving a **minimum rank** on **all Master charts** (and Ultima charts in New and above) **in the entire game**.
 
+Possession status also appears for Version Overpower and HOT Overpower on the score screen.
+
 | Possession Type | Player Card                                                                     |
 | :-------------- | :------------------------------------------------------------------------------ |
 | Silver          | ![Silver possession indicator](images/pos-silver.png){: style="width: 300px"}   |
 | Gold            | ![Gold possession indicator](images/pos-gold.png){: style="width: 300px"}       |
 | Platinum        | ![Platinum possession indicator](images/pos-plat.png){: style="width: 300px"}   |
 | Rainbow         | ![Rainbow possession indicator](images/pos-rainbow3s.png){: style="width: 300px"} |
+| Rainbow+/Kiwami |            |
 
 The conditions for achieving rating possession are as follows:
 
@@ -95,7 +98,7 @@ The conditions for achieving rating possession are as follows:
 | **Rainbow** | 16.75 or above     | SS+ or above |    99.**6**%    |
 
 | LUMINOUS    |                    |              |                 |
-| ----------- | :----------------: | :-------- -: | :-------------: |
+| ----------- | :----------------: | :----------: | :-------------: |
 | **Colour**  |   **Rating**       |   **Rank**   | **OP required** |
 | Silver      | 16.25 or above     |   S or above |       N/A       |
 | Gold        | 16.50 or above     |  S+ or above |      97.5%      |
@@ -108,7 +111,7 @@ The conditions for achieving rating possession are as follows:
 | Silver      | 16.25 or above |     S or above   |       N/A       |
 | Gold        | 16.50 or above |    S+ or above   |      97.5%      |
 | Platinum    | 16.75 or above |   SS or above    |   **99.00**%    |
-| **Rainbow** | 17.00 or above | **SSS** or above |   99\.**50**%   |
+| **Rainbow** | 17.00 or above | **SSS** or above |   99.**50**%   |
 
 | VERSE~X-VERSE-X |                    |              |                 |
 | --------------- | :----------------: | :----------: | :-------------: |
@@ -125,6 +128,15 @@ The conditions for achieving rating possession are as follows:
 | Gold            | 16.00 or above | **S** or above  |      97.5%      |
 | Platinum        | 16.00 or above | **S+** or above |     99.00%      |
 | **Rainbow**     | 16.00 or above | **SS** or above |     99.50%      |
+
+| Mate+           |                |                 |                 |
+| --------------- | :------------: | :-------------: | :-------------: |
+| **Colour**      |  **Rating**    |    **Rank**     | **OP required** |
+| Silver          | 16.00 or above |  S or above     |       N/A       |
+| Gold            | 16.00 or above | S or above  |      97.5%      |
+| Platinum        | 16.00 or above | S+ or above |     99.00%      |
+| Rainbow         | 16.00 or above | SS or above |     99.50%      |
+| Rainbow+/Kiwami | ? or above     | **SSS** or above |  **99.7?%**    |
 
 _Credit to beerpsi for finding accurate possession thresholds and values_
 

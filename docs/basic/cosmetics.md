@@ -8,6 +8,10 @@ X-VERSE-X: Achieving all justice on Ultima difficulty charts will now reward a t
 
 ![Ultima Titles](images/ultima-title.png)
 
+**Mate+**: All Justice titles for Expert and Master difficulties have been redesigned.
+
+![Mate+ EXP/MAS AJ Titles](images/aj-titles-mate+.png)
+
 ## Penguin Avatar
 
 **NEW**: players now have their very own **Penguin Avatar** that will show up in the bottom left of the play area throughout the game.
@@ -53,6 +57,12 @@ The player can also check their assigned tasks in the song selection menu by sel
 
 More details on Chunithm Mission can be found on the [JP wiki](https://wikiwiki.jp/chunithmwiki/%E3%83%81%E3%83%A5%E3%82%A6%E3%83%8B%E3%82%BA%E3%83%A0%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3).
 
+## Login Challenge
+
+**Mate+**: Login Challenge is a reward system where players progress upon the first login by popping balloons (once a day). Daily bonuses may allow players to pop two balloons.
+
+![Login Challenge](images/login-challenge.png)
+
 ## Chunithm Achievement
 
 **LUMINOUS+**: Chunithm Achievement is a progression system tracked across a user's account. Split by difficulty, persistent quests such as "Rank SSS/Full Combo/All Justice/Absolute Skill Clear,"  are displayed. Once a player has achieved a given milestone, they are rewarded a number of "Trophy Stars" as indicated by the quest. There are separate tabs for the entire game and the current version.
@@ -72,9 +82,9 @@ As more stars are acquired, the rank of the Player Trophy will increase at given
 
 ![Verse Achievement](images/achievement-verse.png)
 
-## Folder Titles
+## Folder/Version Titles
 
-**VERSE**: "premium" titles based on the versions of Chunithm were introduced. These special titles require completion of **all difficulties** (except Ultima) of **all charts** within the version folder. There are three tiers for these titles, all **rank S** or above (Spirit), all **rank SSS** or above (Tribute), and all **All Justice** (Legend).
+**VERSE**: "premium" version titles based on the versions of Chunithm were introduced. These special titles require completion of **all difficulties** (except Ultima) of **all charts** within the version folder. There are three tiers for these titles, all **rank S** or above (Spirit), all **rank SSS** or above (Tribute), and all **All Justice** (Legend).
 
 ![VERSE folder titles](images/verse-titles-1.png)
 
@@ -84,6 +94,10 @@ Additionally, you may now equip up to **three** titles on your profile. In gamep
 
 ![VERSE three titles equippable](images/verse-titles-2.png)
 
+**Mate+**: Full Chain titles have been added. Similar to existing version titles, these can be obtained by achieving **full chain** on all charts of all difficulties (except Ultima) within a version. The rank of the full chain (gold/platinum/rainbow) does not affect the requirement.
+
+![Full-Chain-Titles](images/full-chain-titles.png)
+
 ## Stage Plate/Background
 
 X-VERSE: the stage background can now be changed in CHUNITHM-NET after an applicable one has been unlocked in game. This background will appear during gameplay.
@@ -92,6 +106,8 @@ X-VERSE: the stage background can now be changed in CHUNITHM-NET after an applic
 
 ## Mate/Mate Room
 
-Mate: L2D animated navigators are added as “Mates”, and act as the announcers for the score result screen. Players can access the Mate Room in **User Box** (end of credit) to rank up the affection level of the Mate in return for cosmetic rewards such as titles and nameplates.
+Mate: L2D animated navigators are added as “Mates”, and act as the announcers for the score result screen. Players can access the Mate Room in **User Box** (end of credit) to rank up the affection level of the Mate in return for cosmetic rewards such as titles and nameplates. In INTL region, Mates are not voiced.
 
 ![Mate Room graphic](images/Mate_Mate-room.png)
+
+**Mate+**: Mates have more voicelines and will appear on the entry/continue screens. 

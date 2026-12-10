@@ -78,11 +78,6 @@ This allows funny things to happen like failing while getting a good score (e.g.
 
 As such, the ability to "clear" charts is much more dependent on your **character's skill** than your actual player skill. By choosing stronger skills than the default, you will not only clear more consistently but you will also make faster map progress.
 
-!!! mitsuyoshi "Mitsuyoshi Tip!"
-    <strong id="mitsuyoshi-4">Strong, efficient character for PLOST</strong>
+Trivia: In PARADISE LOST, one character's unique skill makes failing all but impossible, and that would be Houjuu Nue (封獣 ぬえ). You can unlock her by completing the **Touhou U.F.O. map** and her unique skill "Unidentified "Terrifying rainbow-colored UFO attack"" is accessible at level 1. Her character art is shown below.
 
-    In PARADISE LOST, one character's unique skill makes failing all but impossible, and that would be Houjuu Nue (封獣 ぬえ). You can unlock her by completing the **Touhou U.F.O. map** and her unique skill "Unidentified "Terrifying rainbow-colored UFO attack"" is accessible at level 1. Her character art is shown below.
-
-    <figure markdown="1">
-    ![Houjuu Nue](images/houjuu-nue.png)
-    </figure>
+![Houjuu Nue](images/houjuu-nue.png)

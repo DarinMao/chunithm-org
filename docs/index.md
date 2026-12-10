@@ -22,12 +22,10 @@ Keep an eye out for the icon below for _Mitsuyoshi Tips_, which serve to highlig
 - M1: [Rainbow song frames](basic/gamescreen.md#mitsuyoshi-1)
 - M2: [Last song side LED colour](basic/gamescreen.md#mitsuyoshi-2)
 - M3: [Use map tickets!](basic/maps.md#mitsuyoshi-3)
-- M4: [Strong, efficient character for PLOST](basic/maps.md#mitsuyoshi-4)
-- M5: [Extra song for matching play (INTL ver.)](basic/matching.md#mitsuyoshi-5)
-- M6: [Field wall detailed table](basic/settings.md#mitsuyoshi-6)
-- M7: [SSS "Rating Guard"](intermediate/rating.md#mitsuyoshi-7)
-- M8: [A comprehensive-ish set of goals to improve at all stages of progression](intermediate/rating.md#mitsuyoshi-8)
-- M9: ["Halfing" air patterns](advanced/patterns.md#mitsuyoshi-9)
+- M4: [Extra song for matching play (INTL ver.)](basic/matching.md#mitsuyoshi-5)
+- M5: [Field wall detailed table](basic/settings.md#mitsuyoshi-6)
+- M6: [A comprehensive-ish set of goals to improve at all stages of progression](intermediate/rating.md#mitsuyoshi-8)
+- M7: ["Halfing" air patterns](advanced/patterns.md#mitsuyoshi-9)
 
 Have questions, want to see a specific section added, or want to contribute? DM me on Discord: @codex_121
 
@@ -138,4 +136,4 @@ Special thanks to kyleforkbomb for hosting and helping port the English Chunithm
 - 2025-10-26: added links to ddrlevelasian’s CHUNITHM Possession Guide
 - 2025-12-19: addition/reorganization of ‘Other Gamemodes’, added ‘Titles’, ‘Stage Plate/Background’, X-VERSE-X updates
 - 2026-07-06: update of current version to Chunithm Mate, added Mate/Mate Room information
-- 2026-12-09: updated with Chunithm Mate+ changes
+- 2026-12-09: updated with Chunithm Mate+ changes, removed outdated Mitsuyoshi Tips

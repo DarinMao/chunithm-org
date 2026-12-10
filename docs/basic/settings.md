@@ -72,6 +72,8 @@ Beyond presets, the fourth settings option is "Detailed Settings", which allows 
 
 _Table adapted from [Chunithm wikiwiki](https://wikiwiki.jp/chunithmwiki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A01)_.
 
+**Mate+**: Chain indicator options have been added (e.g., matching icon next to player placement when chain is held).
+
 ## Tips for Adjusting Offset
 
 TL;DR:
@@ -115,9 +117,7 @@ As such, I would follow the following method to calibrate offset:
 
 One final note about offset is that the **scroll speed** and **field wall** can also be used as a tool to subjectively adjust the timing of notes. From personal experience, increasing the scroll speed shifts the fast/late distribution away from the fast side.
 
-!!! mitsuyoshi "Mitsuyoshi Tip!"
-    <strong id="mitsuyoshi-6">Field wall detailed table</strong>
 
-     A table that displays the effective speed of various scroll speed + field wall combinations can be found below [(original account removed)](https://fxtwitter.com/shirohara_64qam/status/1743965181267587559?t=5_YH1k3iF6hnB8NIXHqxbQ&s=19).
+A table that displays the effective speed of various scroll speed + field wall combinations can be found below [(original account removed)](https://fxtwitter.com/shirohara_64qam/status/1743965181267587559?t=5_YH1k3iF6hnB8NIXHqxbQ&s=19).
 
-     ![Scroll speed / field wall table](images/field-wall-table.png)
+![Scroll speed / field wall table](images/field-wall-table.png)

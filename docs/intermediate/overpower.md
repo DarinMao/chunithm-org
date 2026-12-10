@@ -136,7 +136,7 @@ The conditions for achieving rating possession are as follows:
 | Gold            | 16.00 or above | S or above  |      97.5%      |
 | Platinum        | 16.00 or above | S+ or above |     99.00%      |
 | Rainbow         | 16.00 or above | SS or above |     99.50%      |
-| Rainbow+/Kiwami | ? or above     | **SSS** or above |  **99.7?%**    |
+| Rainbow+/Kiwami | 16.00 or above | **SSS** or above |  **99.75%**    |
 
 _Credit to beerpsi for finding accurate possession thresholds and values_
 

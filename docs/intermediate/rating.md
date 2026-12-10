@@ -18,7 +18,8 @@ The colour of the rating is dependent on which rating bracket it falls into.
 | 13.25 to 14.49 | Silver      |
 | 14.50 to 15.24 | Gold        |
 | 15.25 to 15.99 | Platinum    |
-| 16.00+         | **Rainbow** |
+| 16.00 to 16.99 | **Rainbow** |
+| 17.00+         | **Rainbow+/Kiwami (極)** |
 
 ??? "Legacy Rating (~**PARADISE LOST**)"
 

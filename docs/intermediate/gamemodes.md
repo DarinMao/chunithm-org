@@ -70,6 +70,10 @@ Online Battle (全国対戦) was introduced in **NEW**, and is a matchmaking mod
 
 Winning in online battle results in your "Battle Rank" increasing, which is shown on your nameplate and can also impact other cosmetic items like titles. Online Battle is only implemented in the JP server.
 
+**Mate+**: The game now displays how active online battle is, and players can now enter a match against 3 CPU opponents. Full chains can also be obtained through this mode.
+
+![Online Battle Mate+](images/online-battle-mate+.png)
+
 ## Unlock Challenge
 
 VERSE: Unlock Challenges are a form of task track where players must clear charts while maintaining a limited lifebar. As soon as the lifebar falls to zero, the attempt immediately ends and the player is sent to the score screen. Clearing the unlock challenge unlocks the chart for normal play.
